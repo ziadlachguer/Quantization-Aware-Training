@@ -1,0 +1,10 @@
+{
+  "variant": "Baseline (Float32)",
+  "model_name": "microsoft/MiniLM-L12-H384-uncased",
+  "test_f1": 0.9843,
+  "test_loss": 0.0169,
+  "disk_size_mb": 127.34,
+  "peak_ram_mb": 1642.97,
+  "ram_delta_mb": 285.52,
+  "inference_time_sec": 17.802
+}

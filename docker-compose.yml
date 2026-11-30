@@ -1,0 +1,25 @@
+services:
+  qat-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mini-lm-qat:v1
+    container_name: qat-gpu-lab
+    shm_size: "2gb"
+    environment:
+      - TOKENIZERS_PARALLELISM=false
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./.hf_cache:/root/.cache/huggingface
+    ports:
+      - "8888:8888"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: tail -f /dev/null

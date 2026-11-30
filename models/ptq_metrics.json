@@ -1,0 +1,11 @@
+{
+  "variant": "PTQ (Dynamic INT8)",
+  "model_name": "microsoft/MiniLM-L12-H384-uncased",
+  "quantized_linear_layers": 0,
+  "test_f1": 0.9896,
+  "test_loss": 0.0145,
+  "disk_size_mb": 66.22,
+  "peak_ram_mb": 1017.75,
+  "ram_delta_mb": 475.75,
+  "inference_time_sec": 12.198
+}

@@ -1,0 +1,11 @@
+{
+  "variant": "QAT (Quantization-Aware INT8)",
+  "model_name": "microsoft/MiniLM-L12-H384-uncased",
+  "quantized_linear_layers": 74,
+  "test_f1": 0.9896,
+  "test_loss": 0.0103,
+  "disk_size_mb": 66.22,
+  "peak_ram_mb": 1938.5,
+  "ram_delta_mb": 436.69,
+  "inference_time_sec": 12.547
+}

@@ -1,0 +1,4 @@
+Version du MiniLM,Score F1,Test Loss,Taille Disque (Mo),Pic RAM CPU (Mo),Empreinte Modèle RAM (Mo),Temps Test Set (s)
+1. Baseline (Float32),0.9843,0.0169,127.34,940.5,352.05,16.596
+2. PTQ (Post-Training INT8),0.9896,0.0145,66.22,1066.83,473.45,12.272
+3. QAT (Aware Training INT8),0.9896,0.0103,66.22,1069.44,479.66,11.545
