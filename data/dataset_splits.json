@@ -1,0 +1,8 @@
+{
+  "dataset": "SetFit/enron_spam",
+  "language": "en",
+  "seed": 42,
+  "train_size": 28544,
+  "val_size": 3172,
+  "test_size": 2000
+}

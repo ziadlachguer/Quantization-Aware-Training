@@ -1,0 +1,21 @@
+{
+  "model": "MiniLM-L12-H384-uncased (Float32)",
+  "parameters": 33360770,
+  "epochs": 2,
+  "train_time_sec": 893.04,
+  "history": {
+    "train_loss": [
+      0.07270399165170627,
+      0.019667165248833322
+    ],
+    "val_f1": [
+      0.9921176141798967,
+      0.9940095250732038
+    ]
+  },
+  "test_f1": 0.9915,
+  "test_errors": 17,
+  "size_mb": 127.28,
+  "cpu_time_50_batches_sec": 265.51,
+  "cpu_ms_per_batch": 5310.2
+}
