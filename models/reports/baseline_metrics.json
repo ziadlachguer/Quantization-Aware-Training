@@ -16,6 +16,6 @@
   "test_f1": 0.991,
   "test_errors": 18,
   "size_mb": 127.28,
-  "cpu_time_50_batches_sec": 261.72,
-  "cpu_ms_per_batch": 5234.5
+  "cpu_time_50_batches_sec": 256.59,
+  "cpu_ms_per_batch": 5131.9
 }
