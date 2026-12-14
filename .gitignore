@@ -3,3 +3,12 @@ __pycache__/
 .ipynb_checkpoints/
 .hf_cache/
 models/*.pt
+
+# Environnement & Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Poids Float32 (> 100 Mo)
+models/model_float/
+*.safetensors
