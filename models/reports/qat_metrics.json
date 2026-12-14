@@ -1,0 +1,9 @@
+{
+  "qat_int8": {
+    "f1_weighted": 0.988,
+    "size_mb": 66.96,
+    "latency_ms_per_email": 173.997,
+    "throughput_emails_per_sec": 5.7,
+    "qat_gpu_train_time_sec": 1054.0
+  }
+}
