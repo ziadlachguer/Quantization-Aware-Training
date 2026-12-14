@@ -1,0 +1,42 @@
+[
+  {
+    "Modèle": "Baseline Float32",
+    "F1-Score (Test)": 0.991,
+    "Variation F1 (%)": 0.0,
+    "Taille (Mo)": 127.34,
+    "Compression": "1.0x",
+    "Latence CPU (ms/email)": 152.457,
+    "Accélération CPU": "1.0x",
+    "Débit (emails/s)": 6.6
+  },
+  {
+    "Modèle": "PTQ Dynamic (INT8)",
+    "F1-Score (Test)": 0.9895,
+    "Variation F1 (%)": -0.15,
+    "Taille (Mo)": 66.22,
+    "Compression": "1.92x",
+    "Latence CPU (ms/email)": 147.507,
+    "Accélération CPU": "1.03x",
+    "Débit (emails/s)": 6.8
+  },
+  {
+    "Modèle": "PTQ Static (INT8)",
+    "F1-Score (Test)": 0.9765,
+    "Variation F1 (%)": -1.46,
+    "Taille (Mo)": 66.97,
+    "Compression": "1.9x",
+    "Latence CPU (ms/email)": 145.641,
+    "Accélération CPU": "1.05x",
+    "Débit (emails/s)": 6.9
+  },
+  {
+    "Modèle": "QAT (INT8)",
+    "F1-Score (Test)": 0.988,
+    "Variation F1 (%)": -0.3,
+    "Taille (Mo)": 66.96,
+    "Compression": "1.9x",
+    "Latence CPU (ms/email)": 173.997,
+    "Accélération CPU": "0.88x",
+    "Débit (emails/s)": 5.7
+  }
+]
