@@ -12,3 +12,4 @@ __pycache__/
 # Poids Float32 (> 100 Mo)
 models/model_float/
 *.safetensors
+*.pt

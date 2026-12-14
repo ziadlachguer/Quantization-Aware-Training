@@ -1,0 +1,20 @@
+{
+  "float32_cpu": {
+    "f1_weighted": 0.991,
+    "latency_ms_per_email": 152.457,
+    "throughput_emails_per_sec": 6.6,
+    "size_mb": 127.34
+  },
+  "ptq_dynamic_int8": {
+    "f1_weighted": 0.9895,
+    "latency_ms_per_email": 147.507,
+    "throughput_emails_per_sec": 6.8,
+    "size_mb": 66.22
+  },
+  "ptq_static_int8": {
+    "f1_weighted": 0.9765,
+    "latency_ms_per_email": 145.641,
+    "throughput_emails_per_sec": 6.9,
+    "size_mb": 66.97
+  }
+}
